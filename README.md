@@ -21,9 +21,21 @@ Proyek ini berfokus pada pengembangan model Machine Learning untuk memprediksi j
 - Kaggle Notebook
 
 ## Repository Contents
-| File | Description |
-|---|---|
-| `prediksi-v6.ipynb` | Notebook berisi preprocessing, feature engineering, model training, dan prediction. |
+MARABEL-Data-Science-Competition-Gammafest-2026/
+│
+├── kaggle/
+│   └── input/
+│       └── competitions/
+│           └── deescuy/
+│               ├── metadata.txt
+│               ├── sample submission.csv
+│               ├── test.csv
+│               ├── train.csv
+│               └── data/
+│
+├── prediksi-v6.ipynb
+│
+└── README.md
 
 
 ## Competition
