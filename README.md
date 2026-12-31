@@ -21,6 +21,7 @@ Proyek ini berfokus pada pengembangan model Machine Learning untuk memprediksi j
 - Kaggle Notebook
 
 ## Repository Contents
+```text
 MARABEL-Data-Science-Competition-Gammafest-2026/
 │
 ├── kaggle/
@@ -36,7 +37,7 @@ MARABEL-Data-Science-Competition-Gammafest-2026/
 ├── prediksi-v6.ipynb
 │
 └── README.md
-
+```
 
 ## Competition
 [Kaggle – Data-Science-Competition-Gammafest-2026](https://www.kaggle.com/competitions/deescuy)
