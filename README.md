@@ -7,16 +7,15 @@ Proyek ini berfokus pada pengembangan model Machine Learning untuk memprediksi j
 ## Methods & Techniques
 - **Data Preprocessing:** Missing value imputation dan categorical encoding.
 - **Feature Engineering:** Ekstraksi fitur tanggal, statistik tim, konfederasi, dan karakteristik pertandingan.
-- **Modeling:** LightGBM dengan Poisson Regression Objective.
+- **Modeling:** Poisson Regression
 - **Hyperparameter Tuning:** Optuna.
-- **Model Validation:** 5-Fold GroupKFold Cross Validation.
+- **Model Validation:** Cross Validation.
 - **Evaluation:** RMSE dan evaluasi prediksi berbobot.
 
 ## Tools & Technologies
 - Python
 - Pandas & NumPy
 - Scikit-learn
-- LightGBM
 - Optuna
 - Kaggle Notebook
 
